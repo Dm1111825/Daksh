@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Hanken Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "EB Garamond", serif;
+  
+  --color-primary: #973100;
+  --color-secondary: #705a4c;
+  --color-tertiary: #57534a;
+  
+  --color-primary-fixed: #ffdbcf;
+  --color-primary-fixed-dim: #ffb59b;
+  --color-on-primary-fixed: #380d00;
+  --color-secondary-fixed-dim: #dec1af;
+  
+  --color-surface: #fff8ef;
+  --color-surface-dim: #e1d9cb;
+  --color-surface-bright: #fff8ef;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #fbf3e4;
+  --color-surface-container: #f5edde;
+  --color-surface-container-high: #efe7d9;
+  --color-surface-container-highest: #e9e2d3;
+  
+  --color-on-surface: #1e1b13;
+  --color-on-surface-variant: #594139;
+  --color-inverse-surface: #343026;
+  --color-inverse-on-surface: #f8f0e1;
+  --color-outline: #8d7167;
+  --color-outline-variant: #e1bfb4;
+  
+  --color-background: #fff8ef;
+  --color-on-background: #1e1b13;
+  --color-surface-variant: #e9e2d3;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-surface);
+    color: var(--color-on-surface);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.hero-gradient {
+  background: radial-gradient(circle at 50% 50%, rgba(151, 49, 0, 0.04) 0%, transparent 70%);
+}

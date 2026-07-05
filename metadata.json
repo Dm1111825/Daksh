@@ -1,0 +1,6 @@
+{
+  "name": "Daksh Portfolio",
+  "description": "Business Analyst Portfolio of Daksh - turning messy data into automated dashboards and decisions",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
